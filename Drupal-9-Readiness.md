@@ -1,6 +1,58 @@
-@todo past in the stuff from midcamp
+Drupal 9 is planned to be released [June 3, 2020](https://www.drupal.org/blog/plan-for-drupal-9). This document is to help explain how `drupal-check` can help you get ready!
 
-Drupal 9 Readiness at MidCamp 2019 Contribution Day
+# I'm a contributor
 
-* Instructions: https://docs.google.com/document/d/1UnVzmQhCv9_IT0-u-tjvWPDR-QQAU31ij2iKkio8U3U/edit#
-* List of Modules: https://docs.google.com/spreadsheets/d/1-W0k4vhdmw7ugzRdSa9orEc43_D5l6PPvUcrB8bw_-0/edit#gid=0
+Great! Every contribution helps make Drupal awesome!
+
+An easy place to get started is to look at issues tagged with `Drupal 9 compatibility` and `Novice`, see https://www.drupal.org/project/issues/search?issue_tags_op=all+of&issue_tags=midcamp2019%2C+Drupal+9+compatibility%2C+Novice
+
+Follow the [Novice code contribution guide](https://www.drupal.org/novice) for more details.
+
+# I'm a module maintainer
+
+During MidCamp 2019, contributors helped generate reports on over 300 of the most popular modules! You can see a list here: https://www.drupal.org/project/issues/search?issue_tags_op=all+of&issue_tags=midcamp2019%2C+Drupal+9+compatibility
+
+If you're looking for tips on how to resolve some of the issues, see: https://github.com/mglaman/drupal-check/wiki/Deprecation-Error-Solutions
+
+**Want to help enable contributors?**
+
+You can break out the drupal-check issues created during MidCamp into smaller tasks and tag them with `Drupal 9 compatibility` and `Novice`.
+
+**How can you run the report yourself?**
+
+1. Go to an environment that has PHP 7.1 or higher
+2. Download the drupal-check executable: curl -O -L https://github.com/mglaman/drupal-check/releases/download/1.0.4/drupal-check.phar
+3. Move it to a directory in your path:
+
+    ```
+    mv drupal-check.phar /usr/local/bin/drupal-check
+    chmod +x /usr/local/bin/drupal-check
+    ```
+
+4. Create a clean Drupal directory:
+
+    ```
+    composer create-project drupal-composer/drupal-project:8.x-dev clean-drupal --no-interaction --stability=dev
+    ```
+
+5. Ensure only dev versions are cloned for modules in this dir:
+
+    ```
+    cd clean-drupal
+    composer config prefer-stable false
+    ```
+
+6. Install your module into the directory:
+
+    ```
+    cd midcamp2019-drupal
+    composer require drupal/your-module-name
+    ```
+
+7. Run the analysis:
+
+    ```
+    drupal-check web/modules/contrib/your-module-name
+    ```
+
+If you run into an issue, please submit it to: https://github.com/mglaman/drupal-check/issues
