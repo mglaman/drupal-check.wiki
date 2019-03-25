@@ -23,7 +23,12 @@ You can break out the drupal-check issues created during MidCamp into smaller ta
 **How can you run the report yourself?**
 
 1. Go to an environment that has PHP 7.1 or higher
-2. Download the drupal-check executable: curl -O -L https://github.com/mglaman/drupal-check/releases/download/1.0.4/drupal-check.phar
+2. Download the drupal-check executable:
+
+    ```
+    curl -O -L https://github.com/mglaman/drupal-check/releases/download/1.0.4/drupal-check.phar
+    ```
+
 3. Move it to a directory in your path:
 
     ```
