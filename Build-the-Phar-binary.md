@@ -1,0 +1,1 @@
+The Phar binary is built on TravisCI for each release and uploaded to GitHub. These instructions are provided for you to build the Phar locally.
