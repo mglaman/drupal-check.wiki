@@ -63,3 +63,9 @@ You can break out the drupal-check issues created during MidCamp into smaller ta
     ```
 
 If you run into an issue, please submit it to: https://github.com/mglaman/drupal-check/issues
+
+**What if I have no compatibility issues?***
+
+You can add this `drupalci.yml` file to indicate you are Drupal 9 ready!
+
+https://gist.github.com/josephdpurcell/1c78367cedc15a075e4231a5a685ced9
