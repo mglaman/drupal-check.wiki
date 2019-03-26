@@ -3,7 +3,22 @@
     * For any form class that inherits FormBase (or any other class that inherits MessengerTrait), replace drupal_set_message with $this->messenger->addMessage
     * Use method addError for drupal_set_message(..., ‘error’), addWarning for drupal_set_message(..., ‘warning’), etc. See the API docs
 * Call to deprecated function entity_view().
-    * @todo
+
+    *From  https://www.drupal.org/node/3033656
+
+        Instead use to inject entity view builder handler into controller and call view() or viewMultiple()
+        Examples
+
+         Before
+
+          `$build = entity_view($node, 'teaser')`
+
+         After
+          ```
+          $builder = \Drupal::entityTypeManager()->getViewBuilder('node'); 
+          $build = $builder->view($node, 'teaser');
+          ```
+
 * Call to deprecated function entity_get_display().  
     * @todo            
 * Call to deprecated function entity_get_form_display().
