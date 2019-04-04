@@ -69,3 +69,30 @@ If you run into an issue, please submit it to: https://github.com/mglaman/drupal
 You can add this `drupalci.yml` file to indicate you are Drupal 9 ready!
 
 https://gist.github.com/josephdpurcell/1c78367cedc15a075e4231a5a685ced9
+
+# I have a Drupal 8 project
+
+If you have a Drupal 8 project you want to get ready for Drupal 9 you can use this tool to see how close you are to upgrading. Fist, ensure you are running the latest version of Drupal 8. Second, ensure you are running the latest versions of each of your contrib modules. Then, follow the steps below to run a report on your project:
+
+1. Go to an environment that has PHP 7.1 or higher
+2. Download the drupal-check executable:
+
+    ```
+    curl -O -L https://github.com/mglaman/drupal-check/releases/download/1.0.4/drupal-check.phar
+    ```
+
+3. Move it to a directory in your path:
+
+    ```
+    mv drupal-check.phar /usr/local/bin/drupal-check
+    chmod +x /usr/local/bin/drupal-check
+    ```
+
+4. Copy your Drupal 8 project code locally
+5. Run the analysis:
+
+    ```
+    drupal-check docroot/modules
+    ```
+
+If you have no issues then you at least know your modules are Drupal 9 ready! If you run into an issue with the drupal-check tool, please submit it to: https://github.com/mglaman/drupal-check/issues. If you find issues with contrib modules, look at issues tagged "Drupal 9 compatibility" on the module's project page.
