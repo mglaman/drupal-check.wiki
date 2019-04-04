@@ -4,7 +4,7 @@ Listed here are common deprecation errors and their solutions. Before replacing 
 
 ## Call to deprecated function drupal_set_message()
 
-Use the Messenger service instead. See https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/bootstrap.inc#L485, https://www.drupal.org/node/2774931, and https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Messenger%21Messenger.php/class/Messenger/8..x for details. Example:
+Use the Messenger service instead. See [core/includes/bootstrap.inc#L485](https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/bootstrap.inc#L485), https://www.drupal.org/node/2774931, and [core/lib/Drupal/Core/Messenger/Messenger.php](https://git.drupalcode.org/project/drupal/blob/8.8.x/core/lib/Drupal/Core/Messenger/Messenger.php) for details.
 
 Before
 
@@ -37,7 +37,7 @@ $build = $builder->view($node, 'teaser');
 
 ## Call to deprecated function entity_get_display()
 
-Use the entity type manager instead. Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/entity.inc#L443 for details. Example:
+Use the entity type manager instead. Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/entity.inc#L443 for details.
 
 Before
 
@@ -73,11 +73,11 @@ After
 
 ## Call to deprecated method [METHOD NAME] of class Drupal\KernelTests\KernelTestBase
 
-Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/KernelTests/AssertLegacyTrait.php for the correct method to use. For example, use `assertEquals` instead of `assertEqual`.
+Refer to [core/tests/Drupal/KernelTests/AssertLegacyTrait.php](https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/KernelTests/AssertLegacyTrait.php) for the correct method to use. For example, use `assertEquals` instead of `assertEqual`.
 
 ## Call to method [METHOD NAME] of deprecated class Drupal\Tests\BrowserTestBase
 
-Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/FunctionalTests/AssertLegacyTrait.php for the correct method to use. For example, use `elementExists` instead of `assertElementPresent`.
+Refer to [core/tests/Drupal/FunctionalTests/AssertLegacyTrait.php](https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/FunctionalTests/AssertLegacyTrait.php) for the correct method to use. For example, use `elementExists` instead of `assertElementPresent`.
 
 # Other Deprecations
 
