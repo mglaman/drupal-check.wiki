@@ -70,6 +70,8 @@ You can add this `drupalci.yml` file to indicate you are Drupal 9 ready!
 
 https://gist.github.com/josephdpurcell/1c78367cedc15a075e4231a5a685ced9
 
+This will ensure that deprecation errors are not suppressed during test runs on Drupal CI.
+
 # I have a Drupal 8 project
 
 If you have a Drupal 8 project you want to get ready for Drupal 9 you can use this tool to see how close you are to upgrading.
