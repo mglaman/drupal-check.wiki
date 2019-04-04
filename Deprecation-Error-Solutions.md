@@ -23,10 +23,10 @@
     * https://api.drupal.org/api/drupal/core%21includes%21entity.inc/function/entity_get_display/8.6.x            
 * Call to deprecated function entity_get_form_display().
     * https://api.drupal.org/api/drupal/core%21includes%21entity.inc/function/entity_get_form_display/8.6.x
-* Call to deprecated method assertIdentical(), assertEqual(), assertNoText(), assertFieldByXPath(), of class Drupal\KernelTests\KernelTestBase.
-    * @todo
+* Call to deprecated method [METHOD NAME] of class Drupal\KernelTests\KernelTestBase.
+    * Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/KernelTests/AssertLegacyTrait.php for the correct method to use. For example, use `assertEquals` instead of `assertEqual`.
 * Call to method [METHOD NAME] of deprecated class Drupal\Tests\BrowserTestBase.
-    * @todo
+    * Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/FunctionalTests/AssertLegacyTrait.php for the correct method to use. For example, use `elementExists` instead of `assertElementPresent`.
 * Class [CLASS NAME] not found and could not be autoloaded. 
     * @todo
 * Usage of deprecated trait [CLASS NAME] in class [CLASS NAME]
