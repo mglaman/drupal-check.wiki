@@ -72,7 +72,9 @@ https://gist.github.com/josephdpurcell/1c78367cedc15a075e4231a5a685ced9
 
 # I have a Drupal 8 project
 
-If you have a Drupal 8 project you want to get ready for Drupal 9 you can use this tool to see how close you are to upgrading. Fist, ensure you are running the latest version of Drupal 8. Second, ensure you are running the latest versions of each of your contrib modules. Then, follow the steps below to run a report on your project:
+If you have a Drupal 8 project you want to get ready for Drupal 9 you can use this tool to see how close you are to upgrading.
+
+Fist, ensure you are running the latest version of Drupal 8. Second, ensure you are running the latest versions of each of your contrib modules. Then, follow the steps below to run a report on your project:
 
 1. Go to an environment that has PHP 7.1 or higher
 2. Download the drupal-check executable:
@@ -92,7 +94,15 @@ If you have a Drupal 8 project you want to get ready for Drupal 9 you can use th
 5. Run the analysis:
 
     ```
-    drupal-check docroot/modules
+    drupal-check docroot/modules/custom
     ```
 
-If you have no issues then you at least know your modules are Drupal 9 ready! If you run into an issue with the drupal-check tool, please submit it to: https://github.com/mglaman/drupal-check/issues. If you find issues with contrib modules, look at issues tagged "Drupal 9 compatibility" on the module's project page.
+If you have no issues then you at least know your modules are Drupal 9 ready! Now, to make sure your contrib modules are also Drupal 9 ready, you can run this command:
+
+    ```
+    drupal-check docroot/modules/contrib
+    ```
+
+There are many compatibility improvements being made during DrupalCon Seattle 2019 on contrib modules, so consider waiting before checking contrib modules.
+
+If you run into an issue with the drupal-check tool, please submit it to: https://github.com/mglaman/drupal-check/issues. If you find issues with contrib modules, look at issues tagged "Drupal 9 compatibility" on the module's project page.
