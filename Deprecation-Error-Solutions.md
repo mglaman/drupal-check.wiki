@@ -18,9 +18,39 @@
              ```
 
 * Call to deprecated function entity_get_display().  
-    * Use the entity type manager instead. Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/entity.inc#L443 for details.
+    * Use the entity type manager instead. Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/entity.inc#L443 for details. Example:
+
+        * Before
+
+            ````
+            entity_get_display($entity_type, $bundle, $view_mode);
+            ````
+
+        * After
+
+            ````
+            Drupal::entityTypeManager()
+              ->getStorage('entity_view_display')
+              ->load($entity_type . '.' . $bundle . '.' . $view_mode);
+            ````
+
 * Call to deprecated function entity_get_form_display().
     * Use the entity type manager instead. Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/includes/entity.inc#L523 for details.
+
+        * Before
+
+            ````
+            entity_get_form_display($entity_type, $bundle, $form_mode);
+            ````
+
+        * After
+
+            ````
+            \Drupal::entityTypeManager()
+              ->getStorage('entity_form_display')
+              ->load($entity_type . '.' . $bundle . '.' . $form_mode);
+            ````
+
 * Call to deprecated method [METHOD NAME] of class Drupal\KernelTests\KernelTestBase.
     * Refer to https://git.drupalcode.org/project/drupal/blob/8.8.x/core/tests/Drupal/KernelTests/AssertLegacyTrait.php for the correct method to use. For example, use `assertEquals` instead of `assertEqual`.
 * Call to method [METHOD NAME] of deprecated class Drupal\Tests\BrowserTestBase.
