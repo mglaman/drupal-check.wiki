@@ -99,9 +99,9 @@ Fist, ensure you are running the latest version of Drupal 8. Second, ensure you 
 
 If you have no issues then you at least know your modules are Drupal 9 ready! Now, to make sure your contrib modules are also Drupal 9 ready, you can run this command:
 
-    ```
-    drupal-check docroot/modules/contrib
-    ```
+```
+drupal-check docroot/modules/contrib
+```
 
 There are many compatibility improvements being made during DrupalCon Seattle 2019 on contrib modules, so consider waiting before checking contrib modules.
 
