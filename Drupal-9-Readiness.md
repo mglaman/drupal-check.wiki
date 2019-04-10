@@ -4,7 +4,7 @@ Drupal 9 is planned to be released [June 3, 2020](https://www.drupal.org/blog/pl
 
 Great! Every contribution helps make Drupal awesome!
 
-An easy place to get started is to look at issues tagged with `Drupal 9 compatibility` and `Novice`, see https://www.drupal.org/project/issues/search?issue_tags_op=all+of&issue_tags=midcamp2019%2C+Drupal+9+compatibility%2C+Novice
+An easy place to get started is to look at issues tagged with `Drupal 9 compatibility` and `Novice`, see https://www.drupal.org/project/issues/search?issue_tags_op=all+of&issue_tags=Drupal+9+compatibility%2C+Novice
 
 Follow the [Novice code contribution guide](https://www.drupal.org/novice) for more details.
 
@@ -12,9 +12,9 @@ Note: if any modules do NOT have Drupal 9 compatibility issues add the following
 
 # I'm a module maintainer
 
-During MidCamp 2019, contributors helped generate reports on over 300 of the most popular modules! You can see a list here: https://www.drupal.org/project/issues/search?issue_tags_op=all+of&issue_tags=midcamp2019%2C+Drupal+9+compatibility
+During contribution sprints, contributors helped generate reports on over 300 of the most popular modules! You can see a list here: https://www.drupal.org/project/issues/search?issue_tags_op=all+of&issue_tags=Drupal+9+compatibility
 
-If you're looking for tips on how to resolve some of the issues, see: https://github.com/mglaman/drupal-check/wiki/Deprecation-Error-Solutions
+If you're looking for tips on how to resolve some of the issues, see: [[Deprecation Error Solutions|Deprecation-Error-Solutions]]
 
 **Want to help enable contributors?**
 
@@ -52,7 +52,6 @@ You can break out the drupal-check issues created during MidCamp into smaller ta
 6. Install your module into the directory:
 
     ```
-    cd midcamp2019-drupal
     composer require drupal/your-module-name
     ```
 
