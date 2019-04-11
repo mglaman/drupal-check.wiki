@@ -1,6 +1,6 @@
 Listed here are common deprecation errors and their solutions. Before replacing the deprecated call, confirm that the version of Drupal you are using does in fact have the newer approach available.
 
-**IMPORTANT!** The examples below are proof of concept. Specific resolution may vary and always use dependency injection where possible.
+**IMPORTANT!** The examples below are proof of concept. Specific resolution may vary and *always use dependency injection where possible*.
 
 ## Call to deprecated function drupal_set_message()
 
