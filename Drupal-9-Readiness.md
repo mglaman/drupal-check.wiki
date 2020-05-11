@@ -20,11 +20,11 @@ You can break out the drupal-check issues created during MidCamp into smaller ta
 
 **How can you run the report yourself?**
 
-1. Go to an environment that has PHP 7.1 or higher
+1. Go to an environment that has PHP 7.2 or higher
 2. Download the drupal-check executable:
 
     ```
-    curl -O -L https://github.com/mglaman/drupal-check/releases/download/1.0.9/drupal-check.phar
+    curl -O -L https://github.com/mglaman/drupal-check/releases/download/latest/drupal-check.phar
     ```
 
 3. Move it to a directory in your path:
@@ -75,11 +75,11 @@ If you have a Drupal 8 project you want to get ready for Drupal 9 you can use th
 
 Fist, ensure you are running the latest version of Drupal 8. Second, ensure you are running the latest versions of each of your contrib modules. Then, follow the steps below to run a report on your project:
 
-1. Go to an environment that has PHP 7.1 or higher
+1. Go to an environment that has PHP 7.2 or higher
 2. Download the drupal-check executable:
 
     ```
-    curl -O -L https://github.com/mglaman/drupal-check/releases/download/1.0.9/drupal-check.phar
+    curl -O -L https://github.com/mglaman/drupal-check/releases/download/latest/drupal-check.phar
     ```
 
 3. Move it to a directory in your path:
