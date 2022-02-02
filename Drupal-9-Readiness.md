@@ -21,39 +21,24 @@ You can break out the drupal-check issues created during MidCamp into smaller ta
 **How can you run the report yourself?**
 
 1. Go to an environment that has PHP 7.2 or higher
-2. Download the drupal-check executable:
-
-    ```
-    curl -O -L https://github.com/mglaman/drupal-check/releases/download/latest/drupal-check.phar
-    ```
-
-3. Move it to a directory in your path:
-
-    ```
-    mv drupal-check.phar /usr/local/bin/drupal-check
-    chmod +x /usr/local/bin/drupal-check
-    ```
-
-4. Create a clean Drupal directory:
+1. Create a clean Drupal directory:
 
     ```
     composer create-project drupal-composer/drupal-project:8.x-dev clean-drupal --no-interaction --stability=dev
     ```
-
-5. Ensure only dev versions are cloned for modules in this dir:
+1. Ensure only dev versions are cloned for modules in this dir:
 
     ```
     cd clean-drupal
     composer config prefer-stable false
     ```
-
-6. Install your module into the directory:
+1. Install your module into the directory:
 
     ```
     composer require drupal/your-module-name
     ```
-
-7. Run the analysis:
+1. Install drupal-check per https://github.com/mglaman/drupal-check#installation
+1. Run the analysis:
 
     ```
     drupal-check web/modules/contrib/your-module-name
