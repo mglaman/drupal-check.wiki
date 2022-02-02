@@ -61,30 +61,18 @@ If you have a Drupal 8 project you want to get ready for Drupal 9 you can use th
 Fist, ensure you are running the latest version of Drupal 8. Second, ensure you are running the latest versions of each of your contrib modules. Then, follow the steps below to run a report on your project:
 
 1. Go to an environment that has PHP 7.2 or higher
-2. Download the drupal-check executable:
+1. Copy your Drupal 8 project code locally
+1. Install drupal-check in your project per https://github.com/mglaman/drupal-check#installation
+1. Run the analysis:
 
     ```
-    curl -O -L https://github.com/mglaman/drupal-check/releases/download/latest/drupal-check.phar
-    ```
-
-3. Move it to a directory in your path:
-
-    ```
-    mv drupal-check.phar /usr/local/bin/drupal-check
-    chmod +x /usr/local/bin/drupal-check
-    ```
-
-4. Copy your Drupal 8 project code locally
-5. Run the analysis:
-
-    ```
-    drupal-check docroot/modules/custom
+    php vendor/bin/drupal-check docroot/modules/custom
     ```
 
 If you have no issues then you at least know your modules are Drupal 9 ready! Now, to make sure your contrib modules are also Drupal 9 ready, you can run this command:
 
 ```
-drupal-check docroot/modules/contrib
+php vendor/bin/drupal-check docroot/modules/contrib
 ```
 
 There are many compatibility improvements being made during DrupalCon Seattle 2019 on contrib modules, so consider waiting before checking contrib modules.
